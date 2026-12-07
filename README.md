@@ -266,6 +266,8 @@ services:
       - ./default.env
     volumes:
       - ./game:/palworld
+      - ./steam_cache:/home/steam/Steam/
+      - ./wineprefix:/home/steam/.wine
     networks:
       - palworld
 
